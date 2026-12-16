@@ -1,0 +1,47 @@
+# ==========================================================
+# Datos de VinDr-Mammo: NO se pueden redistribuir
+# (acuerdo de uso de datos de PhysioNet)
+# ==========================================================
+
+# Imágenes originales y preprocesadas
+*.dcm
+*.dicom
+*.zip
+*.png
+*.jpg
+*.jpeg
+imagenes/
+mascaras/
+datos/
+data/
+
+# Etiquetas y metadatos del conjunto
+breast-level_annotations.csv
+finding_annotations.csv
+metadata.csv
+mamas.csv
+errores.csv
+particion*.csv
+
+# Predicciones por mama (contienen identificadores y etiquetas reales)
+predicciones_*.csv
+caracteristicas*.csv
+
+# Modelos entrenados (pesados)
+*.pt
+*.pth
+*.ckpt
+
+# Excepción: figuras propias sin mamografías
+!figuras/*.png
+
+# ==========================================================
+# Sistema y entorno
+# ==========================================================
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+.venv/
+venv/
